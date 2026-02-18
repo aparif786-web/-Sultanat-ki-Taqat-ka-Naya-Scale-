@@ -1,0 +1,1 @@
+# -Sultanat-ki-Taqat-ka-Naya-Scale-
